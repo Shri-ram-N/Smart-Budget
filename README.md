@@ -4,7 +4,7 @@ A personal finance management web application built to help users track income, 
 
 ## 🌐 Live Demo
 
-**Try Smart Budget here:** [https://shri-ram-n.github.io/smart_budget/](https://shri-ram-n.github.io/Smart_Budget/)
+**Try Smart Budget here:** [https://shri-ram-n.github.io/smart_budget/](https://shri-ram-n.github.io/Smart-Budget/)
 
 ## ✨ Features
 
