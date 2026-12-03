@@ -1,4 +1,4 @@
-# Smart Budget 💰
+# Smart Budget
 
 A personal finance management web application built to help users track income, manage expenses, plan monthly budgets, analyze financial habits, and monitor savings goals.
 
@@ -6,7 +6,7 @@ A personal finance management web application built to help users track income, 
 
 **Try Smart Budget here:** [https://shri-ram-n.github.io/smart_budget/](https://shri-ram-n.github.io/Smart-Budget/)
 
-## ✨ Features
+## Features
 
 - **Dashboard** — View total income, expenses, savings, available balance, and recent transactions.
 - **Transaction Management** — Add, edit, delete, search, filter, and sort transactions.
@@ -19,7 +19,7 @@ A personal finance management web application built to help users track income, 
 - **User Authentication** — Register and log in to access the application.
 - **Data Export** — Export transaction data in JSON or CSV format.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - HTML5
 - CSS3
@@ -68,7 +68,7 @@ smart_budget/
     └── utils.js
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -96,7 +96,7 @@ smart_budget/
 
 5. Open the locally served website in your browser.
 
-## 💾 Data Storage
+## Data Storage
 
 Smart Budget uses browser LocalStorage to store user-related information and financial transaction data.
 
@@ -121,7 +121,7 @@ This application is a learning project and should not be used to store sensitive
 - Data backup and synchronization across devices
 - Additional financial planning tools
 
-## 👨‍💻 Author
+## Author
 
 **Shri-ram-N**
 
